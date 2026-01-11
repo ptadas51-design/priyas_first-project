@@ -1,0 +1,78 @@
+@font-face{
+    font-family: seb;
+    src: url(https://www.iculture.nl/wp-content/uploads/2025/09/iPhone_17_Pro_Max_oranje.jpg?w=700&h=700&fit=crop);
+}
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#nav{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(44,44,44);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+}
+h4{
+    color: white;
+    font-weight: 400;
+}
+
+#center{
+    height: 70%;
+    width: 100%;
+    background-image: url();
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
+     text-align: center;
+    padding-top: 120px;
+}
+#center h1{
+    color: white;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: seb;
+}
+#center h5{
+    color: white;
+    font-size: 35px;
+}
+#links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+#links button{
+    padding: 15px 24px;
+    border-radius: 50px;
+     background-color: royalblue;
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+    border: none;
+
+}
+
